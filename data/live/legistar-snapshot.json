@@ -1,118 +1,17 @@
 {
   "source": "Greensboro Legistar Web API (webapi.legistar.com/v1/greensboro)",
-  "fetchedAt": "2026-12-01T03:39:21.318129+00:00",
+  "fetchedAt": "2026-12-08T02:50:32.768996+00:00",
   "matters": {
     "sep_authorizing_resolution": {
       "matterId": 6283,
-      "matterFile": "ID 19-0770",
-      "title": "Resolution to Support Establishment of a 20-Year Strategic Energy Plan and Goals to Transition to 100% Renewable Energy for The City Of Greensboro",
-      "type": "Resolution",
-      "status": "Passed",
-      "introDate": "2019-11-07T00:00:00",
-      "agendaDate": "2019-12-03T00:00:00",
-      "passedDate": "2019-12-03T00:00:00",
-      "actions": [
-        {
-          "date": "2019-12-03T00:00:00",
-          "action": "adopt",
-          "actionText": "Moved by Councilmember Thurm, seconded by Councilmember Wells, to adopt the resolution. The motion carried on the following roll call vote:",
-          "passed": true,
-          "passedLabel": "Pass",
-          "isRollCallVote": false,
-          "mover": "Tammi Thurm",
-          "seconder": "Goldie F. Wells",
-          "body": "City Council"
-        }
-      ],
-      "legistarUrl": "https://greensboro.legistar.com/LegislationDetail.aspx?ID=BE15F1F9-8955-4FEB-ABCD-89B8632B5E6F"
+      "error": "HTTP Error 403: Forbidden"
     },
     "sep_extension_resolution": {
       "matterId": 7002,
-      "matterFile": "ID 20-0655",
-      "title": "Resolution to Extend Time for Development of a 20-Year Strategic Energy Plan and Goals to Transition to 100% Renewable Energy for the City Of Greensboro",
-      "type": "Resolution",
-      "status": "Passed",
-      "introDate": "2020-09-03T00:00:00",
-      "agendaDate": "2020-09-15T00:00:00",
-      "passedDate": "2020-09-15T00:00:00",
-      "actions": [],
-      "legistarUrl": "https://greensboro.legistar.com/LegislationDetail.aspx?ID=CC6FBA11-AC18-40C9-8C71-1614EFEC339E"
+      "error": "HTTP Error 403: Forbidden"
     }
   },
-  "discoveredMatters": [
-    {
-      "matterId": 7002,
-      "matterFile": "ID 20-0655",
-      "title": "Resolution to Extend Time for Development of a 20-Year Strategic Energy Plan and Goals to Transition to 100% Renewable Energy for the City Of Greensboro",
-      "status": "Passed",
-      "passedDate": "2020-09-15T00:00:00",
-      "term": "renewable"
-    },
-    {
-      "matterId": 6348,
-      "matterFile": "ID 19-0835",
-      "title": "Resolution Granting a Utility Easement to Duke Energy Corporation for Access to the White Street Landfill to Provide Electrical Service for the Solar Park",
-      "status": "Passed",
-      "passedDate": "2019-12-17T00:00:00",
-      "term": "solar"
-    },
-    {
-      "matterId": 6283,
-      "matterFile": "ID 19-0770",
-      "title": "Resolution to Support Establishment of a 20-Year Strategic Energy Plan and Goals to Transition to 100% Renewable Energy for The City Of Greensboro",
-      "status": "Passed",
-      "passedDate": "2019-12-03T00:00:00",
-      "term": "renewable"
-    },
-    {
-      "matterId": 2699,
-      "matterFile": "ID 15-0794",
-      "title": "Resolution Authorizing a Lease Agreement with the Sustainable Energy Community Development Corporation for the T. Z. Osborne Water Reclamation Plant Solar Project",
-      "status": "Agenda Ready",
-      "passedDate": "2015-10-05T00:00:00",
-      "term": "solar"
-    },
-    {
-      "matterId": 2507,
-      "matterFile": "ID 15-0607",
-      "title": "Resolution Authorizing an Amendment to the White Street Landfill Gas Utilization Project Agreement to Include a Solar Facility",
-      "status": "Passed",
-      "passedDate": null,
-      "term": "solar"
-    },
-    {
-      "matterId": 2432,
-      "matterFile": "ID 15-0532",
-      "title": "Presentation on Solar Project at the Landfill",
-      "status": "Agenda Ready",
-      "passedDate": null,
-      "term": "solar"
-    },
-    {
-      "matterId": 2132,
-      "matterFile": "ID 15-0232",
-      "title": "Update by the Community Sustainability Council (Greenhouse Gas Estimates)",
-      "status": "Agenda Ready",
-      "passedDate": null,
-      "term": "greenhouse gas"
-    },
-    {
-      "matterId": 2131,
-      "matterFile": "ID 15-0231",
-      "title": "Growing Solar in Greensboro Presentation",
-      "status": "Agenda Ready",
-      "passedDate": null,
-      "term": "solar"
-    },
-    {
-      "matterId": 1149,
-      "matterFile": "ID 14-0111",
-      "title": "Resolution Approving License Agreement with Brightfield Transportation Solutions for the Installation of an Electric Vehicle Charging Station",
-      "status": "Agenda Ready",
-      "passedDate": null,
-      "term": "electric vehicle"
-    }
-  ],
+  "discoveredMatters": [],
   "discoveryTerms": [
     "Strategic Energy Plan",
     "renewable",
@@ -128,7 +27,60 @@
     "fleet transition",
     "tree canopy"
   ],
-  "discoveryErrors": [],
+  "discoveryErrors": [
+    {
+      "term": "Strategic Energy Plan",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "term": "renewable",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "term": "energy audit",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "term": "greenhouse gas",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "term": "solar",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "term": "electric vehicle",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "term": "zero emission",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "term": "EECBG",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "term": "Fresh Coast",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "term": "Nimble Energy",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "term": "BuildingLogiX",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "term": "fleet transition",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "term": "tree canopy",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
   "searchTermsTriedNoMatch": [
     "EECBG",
     "Nimble Energy",
@@ -141,6 +93,6 @@
     "publisher": "City of Greensboro / Legistar (Granicus)",
     "title": "Legistar Web API — matters, matter history/votes",
     "url": "https://webapi.legistar.com/v1/greensboro",
-    "retrievedDate": "2026-12-01"
+    "retrievedDate": "2026-12-08"
   }
 }
