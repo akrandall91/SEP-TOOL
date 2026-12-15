@@ -1,6 +1,6 @@
 {
   "source": "Greensboro Legistar Web API (webapi.legistar.com/v1/greensboro)",
-  "fetchedAt": "2026-12-08T02:50:32.768996+00:00",
+  "fetchedAt": "2026-12-15T10:39:23.139610+00:00",
   "matters": {
     "sep_authorizing_resolution": {
       "matterId": 6283,
@@ -93,6 +93,6 @@
     "publisher": "City of Greensboro / Legistar (Granicus)",
     "title": "Legistar Web API — matters, matter history/votes",
     "url": "https://webapi.legistar.com/v1/greensboro",
-    "retrievedDate": "2026-12-08"
+    "retrievedDate": "2026-12-15"
   }
 }
